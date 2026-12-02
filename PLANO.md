@@ -2,7 +2,7 @@
 
 **courseId:** `claude-code`
 **Emoji:** ê°Å¸Â¤â
-**Formato:** ARCKHê v2 (dark premium + camada de aprendizagem)
+**Formato:** ARCKHÉ v2 (dark premium + camada de aprendizagem)
 **Base:** infogrêÂ¡fico "Track Your Transition Into Claude Code" (12 semanas, 234 tasks)
 
 ---
@@ -72,5 +72,5 @@
 - MêÂ³dulos prêÂ¡ticos: ê¢â°Â¥1 exemplo copy-run real
 - MêÂ³dulos fundamento: definir cada termo inline
 - Manifesto completo em todas as pêÂ¡ginas
-- Anti-FOUC + learn.css + learn.js + ARCKHê.init()
+- Anti-FOUC + learn.css + learn.js + ARCKHÉ.init()
 - Cores: T1=Emerald, T2=Blue, T3=Purple, T4=Amber, T5=Teal
